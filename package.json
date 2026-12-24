@@ -1,0 +1,18 @@
+{
+  "name": "transjogja-motion-graphic-skills",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Enam skill motion graphic untuk agent, contoh Trans Jogja dan template video edukasi yang bisa dirender dari JSON.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "doctor": "node scripts/doctor.cjs",
+    "sync": "node sync.cjs",
+    "check": "node sync.cjs --check && node scripts/check.cjs",
+    "preview": "node examples/fokus/motion.cjs --preview",
+    "render": "node examples/fokus/motion.cjs",
+    "verify": "node scripts/verify.cjs",
+    "frames:tj": "npm --prefix examples/trans-jogja run frames",
+    "render:tj": "npm --prefix examples/trans-jogja run render"
+  },
+  "dependencies": { "@napi-rs/canvas": "0.1.100" }
+}

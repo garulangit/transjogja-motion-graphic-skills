@@ -1,4 +1,6 @@
 # Trans Jogja • Busnya kapan? Haltenya ramai?
+[Beranda](../../README.md) · [MP4 vertikal](materi/Trans-Jogja-Logo-9x16.mp4) · [MP4 horizontal](materi/Trans-Jogja-Logo-16x9.mp4) · [Storyboard](materi/Storyboard-Trans-Jogja.pdf) · [Panduan adegan](SKILL.md)
+
 ![Pratinjau kampanye](materi/Pratinjau-Logo.png)
 
 Folder [materi](materi/) memuat dua MP4, storyboard, sampul, peta, dan caption. [VO.txt](VO.txt) berisi naskah opsional untuk suara perempuan muda yang ceria. Uji durasinya saat merekam. Video memakai SFX saja.
@@ -8,11 +10,13 @@ Video promosi 22 detik. Sasaran penonton adalah penumpang yang turun di Stasiun 
 
 ## Edit lewat Claude Code atau Codex
 
-Buka folder examples/trans-jogja sebagai proyek. Panduan lokal bernama trans-jogja-motion tersedia di .claude/skills dan .agents/skills. Jika aplikasi menyembunyikan folder bertitik, berikan isi file SKILL.md kepada asisten. File PROMPT.txt berisi contoh perintah.
+Dari akar repo, minta agent menyalin contoh ke projects/tj-v2 dan mengikuti [petunjuk revisi](PROMPT.txt). Jika hanya membuka folder examples/trans-jogja, jadikan salinannya sebagai proyek. Panduan lokal bernama trans-jogja-motion tersedia di .claude/skills dan .agents/skills. Jika aplikasi menyembunyikan folder bertitik, berikan isi file SKILL.md kepada asisten. File PROMPT.txt berisi contoh perintah.
 
 ## Render lokal
 
-Gunakan Node.js 20 atau lebih baru, npm, dan FFmpeg dengan encoder libx264 serta AAC di PATH. Jalankan di folder proyek.
+Dari akar repo, jalankan `npm ci`, `npm run frames:tj`, lalu `npm run render:tj`. Gunakan Node.js 20 atau lebih baru, npm, dan FFmpeg dengan encoder libx264 serta AAC di PATH.
+
+Jika folder contoh berdiri sendiri, jalankan perintah berikut di folder tersebut.
 
     npm install
     npm run frames
@@ -23,10 +27,22 @@ npm run frames menghasilkan delapan gambar PNG vertikal untuk meninjau adegan. n
 
     SCALE=0.5 FPS=24 OUTPUT=preview.mp4 node motion.cjs --vertical
 
+## Bagian yang bisa diubah
+
+| Waktu | Fungsi di [motion.cjs](motion.cjs) | Apa yang diubah |
+| --- | --- | --- |
+| 0–2 detik | `intro` | Pertanyaan pembuka |
+| 2–4,7 detik | `phone`, `phoneMap` | Ponsel, bus dan judul |
+| 4,7–8,2 detik | `search` | Ketikan, nama halte dan interaksi |
+| 8,2–10,8 detik | `route`, `mapCamera` | Gerak bus dan posisi kamera |
+| 10,8–14,6 detik | `arrivals` | Estimasi dan pertanyaan kedua |
+| 14,6–19,5 detik | `feature`, `snapshot`, `still` | Halte Snapshot dan interval foto |
+| 19,5–22 detik | `end`, `partnerCredits` | Ajakan dan logo mitra |
+
 ## Penggantian materi
 
 - motion.cjs mengatur teks, bentuk, palet, semua animasi dan waktu. File ini menggunakan Canvas melalui @napi-rs/canvas.
-- assets/transjogja.png dan assets/bus.png berasal dari materi Trans Jogja yang dibagikan dalam percakapan, halaman 30 dan 1. Konfirmasi hak publikasi sebelum menyebarluaskan materi.
+- assets/transjogja.png dan assets/bus.png berasal dari materi Trans Jogja pada halaman 30 dan 1 presentasi kampanye. Konfirmasi hak publikasi sebelum menyebarluaskan materi.
 - Halte Snapshot, interval 10 detik, jalur 1B, 3B, 8, L-1 dan contoh waktu tiba merujuk pada gambar kampanye yang dibagikan. Posisi bus serta peta dibuat untuk menjelaskan konsep. Antarmuka disederhanakan.
 - Opsional, tambahkan foto yang disetujui sebagai assets/snapshot.png. Aplikasi akan menggunakannya otomatis saat render. Gunakan foto tanpa data pribadi yang dapat dikenali. Rasio bidang foto 486 x 219. Sinkronkan indikator kepadatan di fungsi snapshot dengan foto.
 - sfx.wav adalah campuran efek suara orisinal untuk animasi ini. Efek dihasilkan dengan Sound lalu disunting dan disinkronkan. Tidak ada musik, suara narator, atau audio dari video TikTok.

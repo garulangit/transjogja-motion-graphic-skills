@@ -1,0 +1,47 @@
+{
+  "slug": "fokus",
+  "series": "Ruang Belajar",
+  "format": "9:16",
+  "fps": 30,
+  "colors": {
+    "ink": "#101943",
+    "paper": "#FFF9E9",
+    "primary": "#433AF2",
+    "accent": "#FFDB43"
+  },
+  "scenes": [
+    {
+      "seconds": 3,
+      "label": "TIPS BELAJAR",
+      "title": ["Susah", "fokus?"],
+      "detail": "Coba tiga langkah ini.",
+      "art": "eye",
+      "theme": "primary"
+    },
+    {
+      "seconds": 3,
+      "label": "LANGKAH 01",
+      "title": ["Pilih satu", "target."],
+      "detail": "Misalnya, baca lima halaman.",
+      "art": "list",
+      "theme": "paper"
+    },
+    {
+      "seconds": 3,
+      "label": "LANGKAH 02",
+      "title": ["Atur waktu", "belajar."],
+      "detail": "Coba mulai dari 25 menit.",
+      "art": "timer",
+      "value": "25",
+      "theme": "ink"
+    },
+    {
+      "seconds": 3,
+      "label": "LANGKAH 03",
+      "title": ["Ambil jeda", "sebentar."],
+      "detail": "Istirahat lima menit, lalu ulangi.",
+      "art": "flower",
+      "theme": "accent"
+    }
+  ]
+}
