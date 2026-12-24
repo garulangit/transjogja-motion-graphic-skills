@@ -1,0 +1,9 @@
+* text=auto
+*.pdf binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.wav binary
+*.cjs text eol=lf
+*.md text eol=lf

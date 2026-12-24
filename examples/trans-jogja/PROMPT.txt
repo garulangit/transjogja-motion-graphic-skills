@@ -1,0 +1,9 @@
+Gunakan skill trans-jogja-motion pada proyek ini. Tinjau motion.cjs, README.md, aset lokal, dan sfx.wav. Buat revisi video promosi aplikasi Trans Jogja 22 detik untuk penumpang yang baru turun dari kereta. Pakai tipografi bergerak, fokus pada satu interaksi per adegan, dan transisi halus dari ponsel ke kartu halte dan peta.
+
+Pertahankan pertanyaan “Kalau haltenya, ramai nggak?” di detik 12,6. Di detik 14,6, perkenalkan “Pantau CCTV Shelter Intermoda” di Stasiun Yogyakarta. Tampilkan Halte Snapshot, foto diam, indikator kepadatan, dan keterangan “Foto diperbarui tiap 10 detik.” Tutup dengan “Cek Halte Snapshot di aplikasi Trans Jogja”. Gunakan aset yang sudah disetujui. Pertahankan label ilustrasi apabila belum ada data resmi.
+
+Sinkronkan ketikan, klik dan rana kamera dengan gambar. Buat komposisi vertikal 1080 x 1920 dan horizontal 1920 x 1080 pada 60 fps. Render dulu delapan gambar tinjauan, cek keterbacaan, lalu ekspor dua MP4 dengan nama baru. Laporkan bagian yang masih perlu diverifikasi sebelum publikasi.
+
+Gunakan peta lokal dengan utara di atas di kedua ukuran. Jaga agar Tugu Jogja tetap berada di timur laut stasiun dan pertahankan atribusi OpenStreetMap.
+
+Mulai detik ke-3 setelah ponsel masuk, pasang watermark PT AMI, simbol Trans Jogja tanpa tulisan, dan NGI di tengah atas. Hilangkan watermark saat berpindah ke penutup. Tampilkan hanya PT AMI dan NGI sebagai logo kecil di tengah bawah penutup, dengan logo lengkap Trans Jogja di atas ajakan.

@@ -1,0 +1,1 @@
+Untuk permintaan motion graphic, baca skills/motion-studio/SKILL.md dan ikuti modul yang disebutkan dari akar repo. Jalankan produksi berdasarkan satu brief. Pertahankan contoh asli. Balas dalam bahasa pengguna dengan tautan hasil, keputusan kreatif penting, dan keterbatasan yang benar-benar terjadi.

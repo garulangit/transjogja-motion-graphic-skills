@@ -1,0 +1,14 @@
+node_modules/
+.env*
+.DS_Store
+/projects/
+/out/
+/*.mp4
+/*.png
+/examples/trans-jogja/*.mp4
+/examples/trans-jogja/*.png
+**/assets/snapshot.png
+*.log
+__pycache__/
+
+**/out/

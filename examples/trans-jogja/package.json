@@ -1,0 +1,18 @@
+{
+  "name": "trans-jogja-motion",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Promosi aplikasi Trans Jogja dan Halte Snapshot, 22 detik",
+  "scripts": {
+    "vertical": "node motion.cjs --vertical",
+    "horizontal": "node motion.cjs",
+    "frames": "node motion.cjs --vertical --frames 1,3.7,6.48,9.55,12,14,17.9,21",
+    "render": "npm run vertical && npm run horizontal"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

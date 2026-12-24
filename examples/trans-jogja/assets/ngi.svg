@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1000" viewBox="0 0 1300 1000">
+  <title>ngi</title>
+  <defs>
+    <linearGradient id="charcoal" x1="0%" y1="74%" x2="96%" y2="32%">
+      <stop stop-color="#222122"/><stop offset="1" stop-color="#424142"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0%" y1="54%" x2="100%" y2="50%">
+      <stop stop-color="#ff9434"/><stop offset="1" stop-color="#e16d00"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop stop-color="#ff5036"/><stop offset="1" stop-color="#ce1d00"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0%" y1="0%" x2="90%" y2="64%">
+      <stop stop-color="#239e6c"/><stop offset="1" stop-color="#1b754d"/>
+    </linearGradient>
+    <linearGradient id="tip" x1="0%" y1="22%" x2="77%" y2="72%">
+      <stop stop-color="#238f60"/><stop offset="1" stop-color="#1c744c"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#charcoal)" d="M0 242H141V283C182 249 231 232 289 232C421 232 501 311 501 446V710C501 748 471 776 431 776C390 776 360 749 360 710V470C360 394 317 354 247 354C208 354 171 368 141 398V710C141 748 111 776 70 776C30 776 0 748 0 710Z"/>
+  <path fill="url(#orange)" fill-rule="evenodd" d="M944 246H1083V750C1083 912 973 1000 801 1000C753 1000 701 993 654 977C618 965 607 933 617 900C628 864 658 854 691 865C729 878 760 883 798 883C886 883 942 840 942 762V744C901 771 851 783 798 783C644 783 525 667 525 509C525 354 642 238 799 238C859 238 903 254 944 280ZM942 403C906 372 866 358 822 358C729 358 660 422 660 511C660 599 729 663 821 663C868 663 909 646 942 616Z"/>
+  <path fill="url(#red)" d="M1138 244H1279V712C1279 751 1248 779 1208 779C1168 779 1138 751 1138 712Z"/>
+  <path fill="url(#leaf)" d="M1054 49C1075 20 1122 0 1165 0C1251 0 1300 45 1300 111C1300 156 1263 191 1219 191C1157 191 1133 152 1126 108C1122 83 1123 63 1113 63C1088 64 1074 67 1060 65C1052 64 1048 58 1054 49Z"/>
+  <path fill="url(#tip)" d="M1054 49C1061 40 1070 32 1083 24C1135 8 1167 20 1184 57C1202 96 1202 146 1283 159C1267 180 1243 191 1219 191C1157 191 1133 152 1126 108C1122 83 1123 63 1113 63C1088 64 1074 67 1060 65C1052 64 1048 58 1054 49Z"/>
+</svg>

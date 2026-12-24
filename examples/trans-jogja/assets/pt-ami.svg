@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1122" height="1343" viewBox="0 0 1122 1343">
+  <title>PT AMI</title>
+  <defs>
+    <linearGradient id="glow" x1="2%" y1="23%" x2="88%" y2="86%">
+      <stop stop-color="#c8b881"/><stop offset="0.6" stop-color="#e6d391"/><stop offset="1" stop-color="#edda96"/>
+    </linearGradient>
+    <linearGradient id="inset" x1="0%" y1="0%" x2="50%" y2="84%">
+      <stop stop-color="#b6a674"/><stop offset="0.6" stop-color="#beaf7b"/><stop offset="1" stop-color="#d5c78b"/>
+    </linearGradient>
+  </defs>
+  <path fill="#d0bf87" d="M41 850L192 305L282 627L250 746L316 746L374 953H93Z"/>
+  <path fill="url(#inset)" d="M194 628L282 627L250 746H165Z"/>
+  <path fill="url(#glow)" d="M165 744H317L235 848L170 834L133 858Z"/>
+  <path fill="#d0bf87" d="M316 745L374 953L235 848Z"/>
+  <path fill="#a1966b" d="M41 850L170 833L236 847L374 953H93Z"/>
+  <path fill="#b2a474" d="M41 850L170 833L93 953Z"/>
+  <path fill="#d2c188" d="M220 199L262 0L354 50L610 954H436Z"/>
+  <path fill="#bbaa78" d="M220 198L309 196L500 873L436 954Z"/>
+  <path fill="#cabb87" d="M220 198L262 0L309 88V196Z"/>
+  <path fill="#e9d695" d="M262 0L354 50L309 90Z"/>
+  <path fill="#a1956b" d="M436 954L500 871L610 954Z"/>
+  <path fill="#d2c188" d="M456 198L497 0L590 50L766 673H591Z"/>
+  <path fill="#bbaa78" d="M456 197L545 196L655 591L591 673Z"/>
+  <path fill="#cabb87" d="M456 198L497 0L545 88V196Z"/>
+  <path fill="#ead696" d="M497 0L590 50L545 89Z"/>
+  <path fill="#a0956b" d="M591 673L655 589L766 673Z"/>
+  <path fill="#d1bf87" d="M691 198L733 0L826 50L1081 954H668L609 745H844Z"/>
+  <path fill="url(#inset)" d="M691 197L781 196L949 783L844 746Z"/>
+  <path fill="#cabb87" d="M691 198L733 0L781 88V196Z"/>
+  <path fill="#ebd796" d="M733 0L826 50L781 89Z"/>
+  <path fill="#ead696" d="M609 745H844L936 759L924 836L861 851H748Z"/>
+  <path fill="#bbaa78" d="M609 745L749 850L668 954Z"/>
+  <path fill="#a0956b" d="M668 954L749 850H863L926 836L1081 954Z"/>
+  <path fill="#cbb46c" fill-rule="evenodd" d="M0 1112H103C160 1112 194 1142 194 1195C194 1248 158 1280 102 1280H63V1343H0ZM63 1161V1229H96C120 1229 134 1218 134 1195C134 1173 120 1161 96 1161ZM201 1112H402V1163H333V1343H270V1163H201ZM472 1343L570 1112H638L737 1343H670L655 1304H552L537 1343ZM575 1256H633L604 1180ZM751 1112H831L888 1245L947 1112H1018V1343H960V1197L909 1319H866L812 1197V1343H751ZM1059 1112H1122V1343H1059Z"/>
+</svg>

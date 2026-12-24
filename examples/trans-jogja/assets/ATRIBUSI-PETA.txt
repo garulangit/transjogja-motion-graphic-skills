@@ -1,0 +1,22 @@
+Peta © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+Data peta.json tersedia di bawah Open Database License (ODbL) 1.0
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Sumber data publik OpenStreetMap API 0.6 pada wilayah pusat Kota Yogyakarta.
+Koordinat lokal berupa meter dari titik acuan 110.36465 BT, 7.78663 LS.
+Sumbu x positif mengarah ke timur. Sumbu y positif mengarah ke selatan.
+
+Tugu Pal Putih Yogyakarta
+https://www.openstreetmap.org/node/5380216213
+
+Stasiun Yogyakarta atau Stasiun Tugu
+https://www.openstreetmap.org/node/12035065368
+
+Shelter Intermoda Stasiun Yogyakarta
+https://www.openstreetmap.org/way/1595461186
+
+Ilustrasi pendekatan ke halte mengacu pada segmen jalur 1B.
+https://www.openstreetmap.org/relation/5334914
+
+Data dipilih, diproyeksikan ke koordinat lokal, dan dikelompokkan untuk menggambar latar peta. Titik shelter mengikuti jalur masuk ke shelter. Gerak ikon bus dipercepat untuk video. Animasi tidak tersambung ke GPS atau data kedatangan saat ini.
