@@ -1,0 +1,25 @@
+{
+  "priority": ["user", "official", "brand", "project", "default"],
+  "ignore": ["transjogja-motion-graphic-skills", "examples/trans-jogja", "trans-jogja-motion", "trans-jogja-brand"],
+  "brands": [
+    {
+      "id": "trans-jogja",
+      "skill": "skills/trans-jogja-brand/SKILL.md",
+      "names": ["Trans Jogja Yogyakarta", "Trans Jogja", "TransJogja"],
+      "abbreviations": ["TJ"],
+      "conflictingNames": ["TransJakarta", "Trans Jakarta"],
+      "locations": ["Yogyakarta", "Jogja", "DIY", "Yogya"],
+      "service": ["halte", "shelter", "bus", "jalur", "rute", "armada", "penumpang", "layanan", "aplikasi", "transportasi"],
+      "logoSha256": [
+        "11d64a678fbb92b93deeaa14b15598e0806362d8745b71c38938f8d83e996975",
+        "505f6d780a366cf698e25b7aeae4348f8497ba70f0231c7f4da77a62c2eb1b49"
+      ],
+      "campaigns": [
+        {
+          "name": "Halte Snapshot",
+          "skill": "examples/trans-jogja/SKILL.md"
+        }
+      ]
+    }
+  ]
+}
