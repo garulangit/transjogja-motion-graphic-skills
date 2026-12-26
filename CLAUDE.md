@@ -8,3 +8,5 @@ Baca permintaan pengguna terlebih dahulu. Gunakan bahasa pengguna. Semua jalur d
 - Baca `docs/agent.md` untuk struktur folder dan `docs/mulai.md` untuk perintah. Simpan bahan dan hasil pengguna di `projects/<slug>/` dan `out/<slug>/`. Jangan menimpa contoh atau mengunggah materi tanpa instruksi pengguna.
 - Jangan menganggap logo, lokasi, durasi, data layanan atau suara dari Trans Jogja berlaku untuk pekerjaan lain. Bedakan data faktual dari ilustrasi.
 - Sampaikan hasil berupa tautan berkas yang benar-benar ada, pengujian yang dilakukan, dan bagian yang masih perlu diverifikasi.
+
+Untuk permintaan motion atau /motion atau $motion, baca skills/motion/SKILL.md dan gunakan preset motion-kit/defaults.json sebelum motion-studio.

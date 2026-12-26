@@ -8,7 +8,7 @@
 | --- | --- |
 | [AGENTS.md](../AGENTS.md) | Instruksi masuk untuk Codex dan agent lain |
 | [CLAUDE.md](../CLAUDE.md) | Instruksi masuk untuk Claude Code |
-| [skills/](../skills/) | Sumber enam skill umum |
+| [skills/](../skills/) | Sumber tujuh skill umum |
 | [.agents/skills/](../.agents/skills/) dan [.claude/skills/](../.claude/skills/) | Salinan lokal yang dibuat oleh [sync.cjs](../sync.cjs) |
 | [examples/trans-jogja/SKILL.md](../examples/trans-jogja/SKILL.md) | Aturan khusus revisi kampanye |
 

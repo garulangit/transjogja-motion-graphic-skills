@@ -1,10 +1,14 @@
 # Motion Graphic Skills
 
-Buat video promosi, tutorial, pengumuman, atau infografik dari satu brief. Enam skill memandu agent dari penulisan naskah sampai pengecekan MP4. **Trans Jogja** memperlihatkan animasi aplikasi dengan peta dan SFX. **Fokus** menunjukkan cara membuat video edukasi dengan mengganti teks dan warna lewat JSON.
+Buat video promosi, tutorial, pengumuman, atau infografik dari satu brief. Tujuh skill memandu agent dari penulisan naskah sampai pengecekan MP4. **Trans Jogja** memperlihatkan animasi aplikasi dengan peta dan SFX. **Fokus** menunjukkan cara membuat video edukasi dengan mengganti teks dan warna lewat JSON.
 
 ![Empat cuplikan video asli. Dua di kiri memperlihatkan aplikasi Trans Jogja dan Halte Snapshot. Dua di kanan memperlihatkan tips belajar dan ilustrasi pengatur waktu.](docs/screenshots/contoh.jpg)
 
 **Tonton contoh** · [Trans Jogja vertikal](examples/trans-jogja/materi/Trans-Jogja-Logo-9x16.mp4) · [Trans Jogja horizontal](examples/trans-jogja/materi/Trans-Jogja-Logo-16x9.mp4) · [Fokus 12 detik](examples/fokus/materi/fokus-9x16.mp4) · [Storyboard PDF](examples/trans-jogja/materi/Storyboard-Trans-Jogja.pdf)
+
+## Gunakan $motion di chat baru
+
+Buka akar repo di Codex dan ketik `$motion Buat infografis dari PDF terlampir.` Di Claude Code gunakan `/motion`. Jika pintasan belum muncul, minta agent membaca [skill motion](skills/motion/SKILL.md). Preset awalnya 45 detik, 1080 × 1920, 60 fps dengan SFX. Untuk instalasi Python dan uji demo 3 detik, ikuti [panduan Motion Kit](motion-kit/README.md). Alur `$motion-studio` tetap tersedia.
 
 ## Coba dengan satu prompt
 
@@ -75,10 +79,11 @@ Pelajari transisi ponsel ke pencarian, gerak bus di peta, watermark, dan efek ra
 
 [Panduan edit](examples/trans-jogja/README.md) · [Materi kampanye](examples/trans-jogja/materi/) · [Naskah VO](examples/trans-jogja/VO.txt) · [SFX](examples/trans-jogja/sfx.wav)
 
-## Enam skill di dalam repo
+## Tujuh skill di dalam repo
 
 | Skill | Tugas | Hasil |
 | --- | --- | --- |
+| [motion](skills/motion/SKILL.md) | Mengolah brief, dokumen atau repo dengan preset Motion Kit | Satu MP4 dengan SFX |
 | [motion-studio](skills/motion-studio/SKILL.md) | Memilih alur kerja sesuai brief | Folder proyek dan urutan produksi |
 | [motion-brief](skills/motion-brief/SKILL.md) | Menentukan cerita dan durasi | Storyboard bertanda waktu dan caption |
 | [motion-design](skills/motion-design/SKILL.md) | Menata teks, ilustrasi, logo, dan warna | Arahan visual untuk setiap ukuran |
